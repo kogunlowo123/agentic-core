@@ -62,7 +62,7 @@ jobs:
           format: cyclonedx-json
           output-file: sbom.cdx.json
       - name: Scan SBOM for vulnerabilities (Grype)
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           sbom: sbom.cdx.json
           fail-build: true
