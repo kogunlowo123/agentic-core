@@ -56,7 +56,7 @@ jobs:
       - name: Build distribution
         run: uv build
       - name: Generate SBOM (Syft)
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: .
           format: cyclonedx-json
